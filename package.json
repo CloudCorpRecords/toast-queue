@@ -1,0 +1,53 @@
+{
+  "name": "@reneturcios/toast-queue",
+  "version": "0.1.0",
+  "description": "Headless toast queue with priority, dedupe by key, pause-on-hover timer math, max-visible windowing, and a thin React binding. Zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rene Turcios",
+  "homepage": "https://github.com/CloudCorpRecords/toast-queue",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/toast-queue.git"
+  },
+  "bugs": "https://github.com/CloudCorpRecords/toast-queue/issues",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./react": {
+      "types": "./src/react.d.ts",
+      "default": "./src/react.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "toast",
+    "queue",
+    "notifications",
+    "headless",
+    "react"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
